@@ -28,8 +28,6 @@
 - [art. 19](art-019.md)
 - [Art. 20. · Relazione al Parlamento (decreto legislativo 23 maggio 2000, n. 196, articolo 4, comma 6)](art-020.md)
 - [Capo V Comitato per l'imprenditoria femminile](altro/chp_VI.md)
-- [Art. 21. · Comitato per l'imprenditoria femminile (legge 25 febbraio 1992, n. 215, articolo 10, commi 1, 2, 3)](art-021.md)
-- [art. 22](art-022.md)
 - [Libro II PARI OPPORTUNITA' TRA UOMO E DONNA NEI RAPPORTI ETICOSOCIALI Titolo I RAPPORTI TRA CONIUGI](altro/chp_VII.md)
 - [Art. 23. · Pari opportunita' nei rapporti fra coniugi](art-023.md)
 - [Titolo II CONTRASTO ALLA VIOLENZA NELLE RELAZIONI FAMILIARI](altro/chp_VIII.md)
