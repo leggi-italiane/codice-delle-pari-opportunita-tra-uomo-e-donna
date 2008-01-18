@@ -1,6 +1,6 @@
 ## Art. 55-bis. · Nozioni di discriminazione
 
-1. Sussiste discriminazione diretta, ai sensi del presente titolo, quando, a causa del suo sesso, una persona e' trattata meno favorevolmente di quanto sia stata o sarebbe trattata un'altra persona in una situazione analoga.
+1. Sussiste discriminazione diretta, ai sensi del presente titolo, quando, a causa del suo sesso, una persona e' trattata meno favorevolmente di quanto sia, sia stata o sarebbe trattata un'altra persona in una situazione analoga.
 
 2. Sussiste discriminazione indiretta, ai sensi del presente titolo, quando una disposizione, un criterio o una prassi apparentemente neutri possono mettere le persone di un determinato sesso in una posizione di particolare svantaggio rispetto a persone dell'altro sesso, a meno che tale disposizione, criterio o prassi siano oggettivamente giustificati da una finalita' legittima e i mezzi impiegati per il conseguimento di tale finalita' siano appropriati e necessari.
 
