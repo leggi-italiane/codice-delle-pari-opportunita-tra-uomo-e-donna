@@ -70,7 +70,6 @@
 - [Art. 55-quater. · Parita' di trattamento tra uomini e donne nei servizi assicurativi e altri servizi finanziari](art-055-quater.md)
 - [Capo II Tutela giudiziaria dei diritti in materia di accesso a beni e servizi e loro fornitura](altro/chp_XVI.md)
 - [art. 55-quinquies](art-055-quinquies.md)
-- [Art. 55-sexies. · Onere della prova](art-055-sexies.md)
 - [Art. 55-septies. · Legittimazione ad agire di associazioni ed enti](art-055-septies.md)
 - [Capo III Promozione della parita' di trattamento](altro/chp_XVII.md)
 - [Art. 55-octies. · Promozione del principio di parita' di trattamento nell'accesso a beni e servizi e loro fornitura](art-055-octies.md)
