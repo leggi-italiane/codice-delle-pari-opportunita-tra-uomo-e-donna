@@ -70,7 +70,6 @@
 - [Art. 55-septies. · Legittimazione ad agire di associazioni ed enti](art-055-septies.md)
 - [Capo III Promozione della parita' di trattamento](altro/chp_XVII.md)
 - [Art. 55-octies. · Promozione del principio di parita' di trattamento nell'accesso a beni e servizi e loro fornitura](art-055-octies.md)
-- [Art. 55-novies. · Ufficio per la promozione della parita' di trattamento nell'accesso a beni e servizi e loro fornitura](art-055-novies.md)
 - [Art. 55-decies. · Relazione alla Commissione europea](art-055-decies.md)
 - [XVIII](altro/chp_XVIII.md)
 - [art. 56](art-056.md)
